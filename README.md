@@ -1,42 +1,41 @@
 # 🚀 EMPIREX 2026 – Registration Website
 
-Official Registration Website for **EMPIREX 2K26** Event.
+Official Registration Website for **EMPIREX 2K26 Event**
 
-🔗 Live Website: https://empirex-2k26.vercel.app  
-📂 GitHub Repository: https://github.com/PrakashWebDevX/EMPIREX-2026-REG-WEBPAGE
+🔗 **Live Website:** https://empirex-2k26.vercel.app
 
 ---
 
 ## 📌 About The Project
 
-EMPIREX 2026 is a modern event registration web application built to provide a smooth and responsive experience for participants.
+**EMPIREX 2026** is a modern event registration web application designed to provide a smooth, fast, and user-friendly experience for participants.
 
 This project focuses on:
 
-- Clean and modern UI
-- Fully responsive design
-- Smooth navigation
-- Easy registration process
-- Deployment-ready structure
+* Clean and modern UI
+* Fully responsive design
+* Smooth navigation
+* Easy registration process
+* Deployment-ready structure
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-- **Vercel** (Deployment)
+* HTML5
+* CSS3
+* JavaScript
+* Vercel (Deployment)
 
 ---
 
 ## ✨ Features
 
-- 🎯 Event registration form
-- 📱 Mobile-friendly responsive design
-- ⚡ Fast loading performance
-- 🎨 Attractive and modern UI layout
-- 🌐 Hosted online using Vercel
+* 🎯 Event registration form
+* 📱 Mobile-friendly responsive design
+* ⚡ Fast loading performance
+* 🎨 Attractive and modern UI layout
+* 🌐 Hosted online using Vercel
 
 ---
 
@@ -55,19 +54,21 @@ EMPIREX-2026-REG-WEBPAGE/
 
 ## 🚀 Getting Started (Run Locally)
 
-1. Clone the repository
+### 1. Clone the repository
 
-```
+```bash
 git clone https://github.com/PrakashWebDevX/EMPIREX-2026-REG-WEBPAGE.git
 ```
 
-2. Navigate into the project folder
+### 2. Navigate into the project folder
 
-```
+```bash
 cd EMPIREX-2026-REG-WEBPAGE
 ```
 
-3. Open `index.html` in your browser
+### 3. Run the project
+
+Open `index.html` in your browser.
 
 ---
 
@@ -79,23 +80,22 @@ To deploy your own version:
 
 1. Push your code to GitHub
 2. Go to https://vercel.com
-3. Import your GitHub repository
-4. Click Deploy
+3. Import your repository
+4. Click **Deploy**
 
 ---
 
 ## 📸 Preview
 
-Live Demo:  
 👉 https://empirex-2k26.vercel.app/
 
 ---
 
 ## 🤝 Contributing
 
-Contributions, suggestions, and improvements are welcome.
+Contributions, suggestions, and improvements are welcome!
 
-If you'd like to contribute:
+Steps to contribute:
 
 1. Fork the repository
 2. Create a new branch
@@ -106,16 +106,7 @@ If you'd like to contribute:
 
 ## 📄 License
 
-This project is open-source and available under the MIT License.
-
----
-
-## 👨‍💻 Developed By
-
-**Prakash**  
-Web Developer | AI Enthusiast | Tech Explorer  
-
-GitHub: https://github.com/PrakashWebDevX
+This project is open-source and available under the **MIT License**.
 
 ---
 
